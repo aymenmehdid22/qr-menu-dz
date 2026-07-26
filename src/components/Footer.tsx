@@ -15,7 +15,7 @@ const Footer: React.FC = () => {
               Made with <Heart className="h-3 w-3 fill-accent text-accent" /> by
             </p>
             <a
-              href="https://unseenumair.github.io/"
+              href=""
               rel="noopener noreferrer"
               target="_blank"
               className="text-sm font-medium text-accent hover:underline"
@@ -25,7 +25,7 @@ const Footer: React.FC = () => {
             </a>
             <div className="flex items-center gap-2">
               <a
-                href="https://github.com/unseenumair/"
+                href="https://github.com/aymenmehdid22/"
                 rel="noopener noreferrer"
                 target="_blank"
                 className="text-muted-foreground transition-colors hover:text-primary"
@@ -34,7 +34,7 @@ const Footer: React.FC = () => {
                 <Github className="h-4 w-4" />
               </a>
               <a
-                href="https://linkedin.com/in/unseenumair/"
+                href="https://linkedin.com/in/aymen-mehdid/"
                 rel="noopener noreferrer"
                 target="_blank"
                 className="text-muted-foreground transition-colors hover:text-primary"
