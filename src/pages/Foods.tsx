@@ -35,7 +35,7 @@ const Foods: React.FC = () => {
   const categoryUrduNames: Record<string, string> = {
     Burgers: 'Burgers',
     Pizza: 'Pizza',
-    Biryani: 'Briyani',
+    Biryani: 'Sandwiches',
     'Other Foods': ' Autre ',
   };
 
@@ -49,7 +49,7 @@ const Foods: React.FC = () => {
             <Search className="absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
             <input
               type="text"
-              placeholder="Search Pakistani cuisine... Biryani, Burgers, Pizza"
+              placeholder="Search menu... Sandwiches, Burgers, Pizza"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full rounded-2xl border border-border bg-card py-3 pl-12 pr-4 text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"

@@ -36,7 +36,7 @@ const Home: React.FC = () => {
                 <p className="mt-4 text-md text-muted-foreground md:text-lg">
                   Des saveurs authentiques livrées directement chez vous.
                   <br className="hidden sm:block" />
-                  Découvrez notre cuisine pakistanaise et commandez en quelques clics !
+                  Découvrez notre cuisine  et commandez en quelques clics !
                 </p>
               </AnimatedSection>
 
@@ -91,7 +91,7 @@ const Home: React.FC = () => {
                       Livraison offerte
                     </p>
                     <p className="text-sm text-muted-foreground">
-                      Dès 500 Rs de commande
+                      Disponible aujourd'hui
                     </p>
                   </div>
                 </div>
